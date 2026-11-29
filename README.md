@@ -1,8 +1,10 @@
-# Electronics sensors, interfaces and peripherals
+# Sensors, displays and peripheral boards
 
-Engineering reference collection from [esp32.co.uk](https://esp32.co.uk/?utm_source=github&utm_medium=referral&utm_campaign=technical_library). This index contains 76 published guides selected by WordPress category and/or title as of 29 November 2026. Full diagrams, context, hardware requirements and instructions remain in the linked articles.
+Small breakout boards are convenient, but their pin labels, supply voltages and pull-ups are not always the same. Here are wiring references and Arduino examples for displays, ADCs, RTCs, sensors and other modules used with microcontrollers.
 
-## Browse the guides
+Full tutorials, wiring diagrams and explanations are on [esp32.co.uk](https://esp32.co.uk/?utm_source=github&utm_medium=referral&utm_campaign=technical_library).
+
+## Peripheral guides
 
 - [ADS1015 12-Bit ADC Pinout: I²C Address Jumper, Schematic, ESP32 Wiring and Arduino Code](https://esp32.co.uk/ads1015-12-bit-adc-breakout-pinout-i2c-jumper-esp32/?utm_source=github&utm_medium=referral&utm_campaign=technical_library)
 - [ADS1115 Breakout Pinout, I²C Address Jumper, Schematic and ESP32 Arduino Example](https://esp32.co.uk/ads1115-breakout-pinout-i2c-address-jumper-schematic-esp32/?utm_source=github&utm_medium=referral&utm_campaign=technical_library)
@@ -81,11 +83,9 @@ Engineering reference collection from [esp32.co.uk](https://esp32.co.uk/?utm_sou
 - [VL53L0X Pinout, I²C Address, XSHUT and ESP32 Arduino Guide](https://esp32.co.uk/vl53l0x-pinout-i2c-address-xshut-esp32-distance-sensor/?utm_source=github&utm_medium=referral&utm_campaign=technical_library)
 - [VL53L0X vs VL53L1X: Best Time-of-Flight Sensor for ESP32](https://esp32.co.uk/vl53l0x-vs-vl53l1x-best-time-of-flight-sensor-esp32/?utm_source=github&utm_medium=referral&utm_campaign=technical_library)
 
-## Using the resources
+Check the actual breakout board before connecting power or signals.
 
-Check the exact board, component version, voltage levels and software versions in each guide. Examples and extracted snippets are not necessarily standalone programs or independently validated. For mains equipment, batteries and moving machinery, use appropriate independent safety protection and qualified installation.
-
-## Related repositories
+## Other projects
 
 - [ESP32 boards, pinouts and hardware reference](https://github.com/esp32-uk/esp32-pinouts)
 - [STM32 examples and peripheral programming](https://github.com/esp32-uk/stm32-examples)
@@ -96,4 +96,4 @@ Check the exact board, component version, voltage levels and software versions i
 - [ESPHome configurations](https://github.com/esp32-uk/esphome-projects)
 - [Complete website catalogue](https://github.com/esp32-uk/esphome-projects/blob/main/docs/website-catalog.md)
 
-Corrections are welcome through GitHub issues. Include relevant hardware and version information. Never submit credentials.
+Found an error or have something useful to add? Open an issue.
